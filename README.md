@@ -1,0 +1,1 @@
+# __guild_golory_bot
