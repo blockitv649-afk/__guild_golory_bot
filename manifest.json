@@ -1,0 +1,13 @@
+{
+  "MajorloginReqBuild_pb2.cpython-313-aarch64-linux-android.so": "4488de17abca26e9c61d83912499e235d27efab96569be4a0d784ef8a787c724",
+  "MajorloginResp_pb2.cpython-313-aarch64-linux-android.so": "df3c9251aacb20f5ea4a3950a4a3bdf8be77f64de6bfadeb8bb5fc098996db8f",
+  "PorTs_pb2.cpython-313-aarch64-linux-android.so": "a941005b56dc202ba92e82ad80b6a26d37cea92c16bd7c450a806a1fc2e46725",
+  "br_engine.cpython-313-aarch64-linux-android.so": "ba99486668d1024514ffff7d48c82665585f1fd0500ec17bd39e383537e5fe11",
+  "br_worker_compiled.cpython-313-aarch64-linux-android.so": "b28b098ab59aa73efbe26553306753446e86021ffe4ca9a03320b5f5c509252b",
+  "friend_request_api.cpython-313-aarch64-linux-android.so": "8abd0adf3f3d16f4e8e13ca33ae1ae5f6f2734e64a5b736c0edb2f4671a7e9c3",
+  "message_ids.cpython-313-aarch64-linux-android.so": "ef44ec3428c4fe631ebbe56a0e78851e25e233a1f404a893a1c75e45314018c2",
+  "midx_app.cpython-313-aarch64-linux-android.so": "4b687ecee50971ae3c705837ba3c2543eb3a518cf7c0c07f7ed3ebfa3fab449c",
+  "nggl_core.cpython-313-aarch64-linux-android.so": "e8ef3ff507f9bf964c5436d0ba2f35e799057853fcf06f334f6f531df51f9cf7",
+  "reqClan_pb2.cpython-313-aarch64-linux-android.so": "8a60532480613abef05280c3bc33e24a98a87043cd5fef6cfe3c872a98c4892d",
+  "shared_accounts.cpython-313-aarch64-linux-android.so": "4ae10efde1c2c8435a84e44a40949f12706ecb9d18ccb35ea4020a0a92d0bc3c"
+}
